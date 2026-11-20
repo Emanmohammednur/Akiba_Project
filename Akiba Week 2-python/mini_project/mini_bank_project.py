@@ -6,7 +6,6 @@ transaction_count =0
 
 print("============= AKIBA BANK =============")
 
-
 while attempts > 0 :
     pin= input("Enter your PIN: ")
 
@@ -16,21 +15,14 @@ while attempts > 0 :
         print("Welcome to Akiba Bank")
         break
 
-
     else:
-
         attempts -= 1
         print("Incorrect PIN")
         print("Attempts remaining :",attempts)
         
-
-        
-
 if authenticated == False:
     print("Too many incorrect attempts")
     print("Your account is locked ")
-
-    
 
 while authenticated == True :
             
@@ -42,7 +34,6 @@ while authenticated == True :
 
     option = input("Enter your option: ")
 
-
     if option == "1":
         print(f"Your balance is:{balance} Birr ")
 
@@ -52,12 +43,14 @@ while authenticated == True :
 
             if deposit <= 0:
                 print("Invalid deposit")
+
             else:
                 balance += deposit
                 transaction_count += 1
 
                 print("Deposit Successful!") 
                 print(f"Your new balance is: {balance} Birr")
+                
         except ValueError:
             print("Please enter valid numeric amount")
             
@@ -83,9 +76,6 @@ while authenticated == True :
         except ValueError:
             print("Please enter valid numeric amount")
 
-            
-
-       
     elif option == "4":
         print("Thank You for using Akiba Bank!")
         print("Transactions made:",transaction_count)
