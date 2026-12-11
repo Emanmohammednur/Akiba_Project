@@ -4,9 +4,9 @@ A backend database project developed as part of the **Akiba Technologies Phase 2
 
 ## Project Overview
 
-The Knowledge Base / Support Docs API is a database project focused on designing and implementing a structured relational database for managing users, documents, categories, and tags.
+The Knowledge Base / Support Docs API project focuses on designing and implementing a structured relational database for managing users, documents, categories, and tags.
 
-The project uses PostgreSQL and raw SQL to establish the database foundation for a Knowledge Base API.
+Using PostgreSQL and raw SQL, this project establishes the database foundation for a Knowledge Base system while applying fundamental database design principles, relational relationships, and data integrity constraints.
 
 ## Technologies
 
@@ -18,13 +18,26 @@ The project uses PostgreSQL and raw SQL to establish the database foundation for
 ## Project Objectives
 
 - Design a relational database using an Entity Relationship Diagram (ERD).
-- Understand and implement database relationships.
-- Create database tables using SQL.
+- Understand and implement one-to-many and many-to-many relationships.
+- Create relational database tables using SQL.
 - Apply primary keys, foreign keys, and database constraints.
+- Normalize database tables to reduce unnecessary data duplication.
 - Insert realistic sample data.
-- Write analytical SQL queries.
-- Understand database indexes and query performance.
-- Connect Python to PostgreSQL.
+- Write analytical SQL queries using joins and aggregate functions.
+- Understand database indexes and query performance using EXPLAIN.
+- Establish a Python connection to PostgreSQL.
+
+## Database Design
+
+The planned database consists of five tables:
+
+| Table | Purpose |
+|---|---|
+| `users` | Stores user information. |
+| `documents` | Stores knowledge base documents. |
+| `categories` | Organizes documents into categories. |
+| `tags` | Stores tags used to classify documents. |
+| `document_tags` | Connects documents and tags through a many-to-many relationship. |
 
 ## Project Structure
 
@@ -42,30 +55,34 @@ week-1-knowledge-base/
 
 ## Project Progress
 
-**Task 1 — Project Setup**
+### Task 1 — Project Setup
 
 - [x] GitHub repository created.
 - [x] Python virtual environment created.
-- [x] PostgreSQL installed.
+- [x] PostgreSQL installed and verified.
 - [x] Project database created.
 - [x] Environment configuration files created.
 - [x] `.gitignore` configured.
 - [x] Initial README created.
 
-**Upcoming Tasks**
+### Upcoming Tasks
 
-- [ ] Task 2: Design the Entity Relationship Diagram (ERD).
-- [ ] Task 3: Create the database schema.
-- [ ] Task 4: Insert sample data.
-- [ ] Task 5: Write analytical SQL queries.
-- [ ] Task 6: Analyze queries and add an index.
-- [ ] Task 7: Connect Python to PostgreSQL.
+- [ ] Task 2 — Design the Entity Relationship Diagram (ERD).
+- [ ] Task 3 — Create the database schema.
+- [ ] Task 4 — Insert sample data.
+- [ ] Task 5 — Write analytical SQL queries.
+- [ ] Task 6 — Analyze query performance and implement an index.
+- [ ] Task 7 — Connect Python to PostgreSQL.
 
 ## Project Status
 
-Currently in development.
+**Currently in development.**
+
+This README will be updated as each task is completed, tested, and documented.
 
 ---
 
+
+**Author:** Eman Mohammednur  
 **Program:** Akiba Technologies — Phase 2 Backend  
 **Project:** Week 1 — Schema Design & Raw SQL
