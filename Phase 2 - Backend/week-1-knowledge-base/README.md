@@ -39,17 +39,26 @@ The planned database consists of five tables:
 | `tags` | Stores tags used to classify documents. |
 | `document_tags` | Connects documents and tags through a many-to-many relationship. |
 
+## Entity Relationship Diagram (ERD)
+
+The ERD illustrates the database tables, their attributes, primary keys, foreign keys, and relationships.
+
+![Knowledge Base ERD](docs/erd.png)
+
 ## Project Structure
 
 ```text
 week-1-knowledge-base/
 │
-├── .venv/
-├── .env
+├── docs/
+│   └── erd.png
+│
 ├── .env.example
 ├── .gitignore
 └── README.md
 ```
+
+**Note:** `.env` and `.venv/` are local development files. They are excluded from Git using `.gitignore` and should not be uploaded to GitHub.
 
 *The project structure will expand as development progresses.*
 
@@ -65,9 +74,17 @@ week-1-knowledge-base/
 - [x] `.gitignore` configured.
 - [x] Initial README created.
 
+### Task 2 — Design the Entity Relationship Diagram (ERD)
+
+- [x] Identified the five database tables.
+- [x] Defined table attributes and data types.
+- [x] Identified primary keys and foreign keys.
+- [x] Designed one-to-many relationships.
+- [x] Designed the many-to-many relationship using `document_tags`.
+- [x] Created and exported the ERD.
+
 ### Upcoming Tasks
 
-- [ ] Task 2 — Design the Entity Relationship Diagram (ERD).
 - [ ] Task 3 — Create the database schema.
 - [ ] Task 4 — Insert sample data.
 - [ ] Task 5 — Write analytical SQL queries.
@@ -81,7 +98,6 @@ week-1-knowledge-base/
 This README will be updated as each task is completed, tested, and documented.
 
 ---
-
 
 **Author:** Eman Mohammednur  
 **Program:** Akiba Technologies — Phase 2 Backend  
